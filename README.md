@@ -236,7 +236,7 @@ The pipeline is designed for easy expansion:
 
 ## License
 
-This project is licensed under the [MIT License](LICENSE).
+This project is licensed under the [MIT + No Capture License (MITNC-1.1)](LICENSE).
 
 ## Contact
 
